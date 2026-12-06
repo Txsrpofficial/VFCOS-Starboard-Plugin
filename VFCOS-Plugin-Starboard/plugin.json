@@ -1,0 +1,25 @@
+{
+  "id": "community-starboard",
+  "name": "Community Starboard",
+  "description": "Collect the server's most-starred messages in a configured channel.",
+  "author": "VFCOS",
+  "version": "1.0.0",
+  "requiredVFCOS": "1.0.0",
+  "dependencies": [],
+  "features": [
+    "starboard"
+  ],
+  "permissions": [
+    "commands.register",
+    "messages.read",
+    "messages.send",
+    "reactions.read"
+  ],
+  "commands": [
+    {
+      "name": "starboardstatus",
+      "description": "Explains how to use this server's Starboard.",
+      "response": "Starboard is enabled. React with ⭐ to a message; messages that reach the configured threshold appear in the Starboard channel."
+    }
+  ]
+}
