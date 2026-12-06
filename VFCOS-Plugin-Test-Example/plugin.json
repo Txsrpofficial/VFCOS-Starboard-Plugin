@@ -1,0 +1,20 @@
+{
+  "id": "plugin-test-example",
+  "name": "Plugin Test Example",
+  "description": "A JSON-only example to verify installation, permissions, configuration, and command responses.",
+  "author": "VFCOS",
+  "version": "1.0.0",
+  "requiredVFCOS": "1.0.0",
+  "dependencies": [],
+  "permissions": [
+    "commands.register",
+    "config.read"
+  ],
+  "commands": [
+    {
+      "name": "plugintest",
+      "description": "Check that the VFCOS test plugin is running.",
+      "response": "{{config.greeting}}, {{user.username}}! The plugin is running in this server."
+    }
+  ]
+}
